@@ -10,6 +10,7 @@
   import Chat from './pages/Chat.svelte';
   import Perfil from './pages/Perfil.svelte';
   import Reglas from './pages/Reglas.svelte';
+  import PerfilPublico from './pages/PerfilPublico.svelte';
   import MatchOverlay from './lib/MatchOverlay.svelte';
   import Toast from './lib/Toast.svelte';
   import { startNotify, stopNotify } from './lib/notify.svelte.js';
@@ -49,6 +50,8 @@
   {#key route.parts[1]}<Chat id={route.parts[1]} />{/key}
 {:else if first === 'charlas'}
   <Charlas />
+{:else if first === 'persona' && route.parts[1]}
+  {#key route.parts[1]}<PerfilPublico id={route.parts[1]} />{/key}
 {:else if first === 'perfil'}
   <Perfil />
 {:else}

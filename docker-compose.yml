@@ -1,6 +1,8 @@
 services:
   esqueje:
-    build: .
+    build:
+      context: .
+      network: host
     image: esqueje:latest
     container_name: esqueje
     restart: unless-stopped

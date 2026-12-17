@@ -110,8 +110,10 @@
     <a href="#/charlas" aria-label="Volver a charlas" class="icon">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5 L8 12 L15 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
     </a>
-    <span class="avatar" aria-hidden="true">{(other?.name || '?').slice(0, 1).toUpperCase()}</span>
-    <span class="who"><b>{other?.name || '…'}</b><span class="label">{other?.comuna}</span></span>
+    <a class="person" href={other ? `#/persona/${other.id}` : undefined} aria-label="Ver el perfil y jardín de {other?.name || ''}">
+      <span class="avatar" aria-hidden="true">{(other?.name || '?').slice(0, 1).toUpperCase()}</span>
+      <span class="who"><b>{other?.name || '…'}</b><span class="label">{other?.comuna ? `${other.comuna} · ` : ''}Ver su jardín ›</span></span>
+    </a>
     <button class="icon" onclick={() => (reporting = !reporting)} aria-label="Reportar o cerrar" aria-expanded={reporting}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 21 L6 4 M6 4 L18 4 L15 8 L18 12 L6 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
     </button>
@@ -197,6 +199,7 @@
   header { display: flex; align-items: center; gap: 10px; padding: 12px 12px 10px; border-bottom: 1.5px solid var(--ink); }
   .icon { width: 44px; height: 44px; border: 0; background: none; display: flex; align-items: center; justify-content: center; color: var(--ink); }
   .avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--leaf); color: var(--green); display: flex; align-items: center; justify-content: center; font: 500 18px var(--display); }
+  .person { flex: 1; display: flex; align-items: center; gap: 10px; min-width: 0; text-decoration: none; color: var(--ink); }
   .who { flex: 1; display: flex; flex-direction: column; }
   .who b { font: 500 18px var(--display); }
   .panel { margin: 12px 16px 0; display: flex; flex-direction: column; gap: 10px; border: 1.5px solid var(--clay-dark); }

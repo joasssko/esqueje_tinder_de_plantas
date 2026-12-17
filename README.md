@@ -6,6 +6,8 @@ Miniapp web (PWA) para hacer match con gente cercana e intercambiar plantas. Aqu
 - **Frontend:** Svelte 5 + Vite, compilado y servido por el mismo PocketBase.
 - **Despliegue:** un solo contenedor Docker con un volumen para los datos.
 
+![presentacion](images/presentacion.png)
+
 ### Importante: HTTPS
 
 Los navegadores **solo entregan la ubicación en HTTPS** (o en `localhost`). Publica la app detrás de tu proxy con certificado

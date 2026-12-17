@@ -572,6 +572,38 @@ routerAdd("POST", "/api/esqueje/push/unsubscribe", (e) => {
   return e.json(200, { ok: true });
 }, $apis.requireAuth("users"));
 
+// ---------------------------------------------------------------- perfil de otra persona
+// GET /api/esqueje/people/{id} → solo si tienen (o tuvieron) un match. Sin correo ni ubicación.
+routerAdd("GET", "/api/esqueje/people/{id}", (e) => {
+  const L = require(`${__hooks}/lib/esqueje.js`);
+  const me = e.auth.id;
+  const id = e.request.pathValue("id");
+  if (id !== me) {
+    const shared = e.app.findRecordsByFilter("matches",
+      "(user_a = {:me} && user_b = {:o}) || (user_a = {:o} && user_b = {:me})", "-created", 1, 0, { me: me, o: id });
+    if (!shared.length) throw new NotFoundError("Solo puedes ver el perfil de alguien con quien hiciste match.");
+  }
+  let u;
+  try { u = e.app.findRecordById("users", id); } catch (_) { throw new NotFoundError("Esta persona ya no está en Esqueje."); }
+  if (u.getBool("banned")) throw new NotFoundError("Esta persona ya no está en Esqueje.");
+  const plants = e.app.findRecordsByFilter("plants", "owner = {:u} && status = 'active'", "-created", 3, 0, { u: id }).map((p) => L.plantCard(e.app, p));
+  const given = e.app.findRecordsByFilter("plants", "owner = {:u} && status = 'exchanged'", "-updated", 12, 0, { u: id }).map((p) => {
+    const c = L.plantCard(e.app, p);
+    return { species: c.species, variety: c.variety, kind: c.kind };
+  });
+  const exchanges = e.app.findRecordsByFilter("matches", "status = 'confirmed' && (user_a = {:u} || user_b = {:u})", "", 0, 0, { u: id }).length;
+  return e.json(200, {
+    id: u.id,
+    name: u.getString("name") || "Alguien",
+    comuna: u.getString("comuna"),
+    wants: u.get("wants") || [],
+    since: u.getString("created").slice(0, 10),
+    exchanges: exchanges,
+    plants: plants,
+    given: given,
+  });
+}, $apis.requireAuth("users"));
+
 // ---------------------------------------------------------------- configuración pública
 routerAdd("GET", "/api/esqueje/config", (e) => {
   const push = typeof $webpush !== "undefined" && $webpush.enabled();
