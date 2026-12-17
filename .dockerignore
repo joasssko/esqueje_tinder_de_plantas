@@ -1,0 +1,9 @@
+.env
+pb_data
+pb/pb_data
+web/node_modules
+web/dist
+tools
+*.md
+.git
+server/pb_data

@@ -1,0 +1,2870 @@
+{
+ "species": [
+  {
+   "name": "Potus",
+   "scientific": "Epipremnum aureum",
+   "aliases": "poto, pothos, potos",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "colgante",
+   "kind": "potus",
+   "varieties": [
+    "Golden",
+    "Marble Queen",
+    "Neón",
+    "N'Joy",
+    "Manjula",
+    "Pearls and Jade",
+    "Global Green",
+    "Snow Queen",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Potus satinado",
+   "scientific": "Scindapsus pictus",
+   "aliases": "scindapsus, potus plateado",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "colgante",
+   "kind": "potus",
+   "varieties": [
+    "Argyraeus",
+    "Exotica",
+    "Silvery Ann",
+    "Trebie",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Filodendro trepador",
+   "scientific": "Philodendron hederaceum",
+   "aliases": "filodendro corazón",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "colgante",
+   "kind": "potus",
+   "varieties": [
+    "Verde",
+    "Brasil",
+    "Micans",
+    "Lemon Lime",
+    "Rio",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Malamadre",
+   "scientific": "Chlorophytum comosum",
+   "aliases": "cinta, lazo de amor, mala madre",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "colgante",
+   "kind": "helecho",
+   "varieties": [
+    "Verde",
+    "Vittatum",
+    "Variegatum",
+    "Bonnie",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Tradescantia",
+   "scientific": "Tradescantia zebrina",
+   "aliases": "judío errante, cucaracha",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "colgante",
+   "kind": "potus",
+   "varieties": [
+    "Zebrina",
+    "Purpusii",
+    "Quadricolor",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Tradescantia verde",
+   "scientific": "Tradescantia fluminensis",
+   "aliases": "amor de hombre",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "colgante",
+   "kind": "potus",
+   "varieties": [
+    "Verde",
+    "Variegata",
+    "Quicksilver",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Tradescantia nanouk",
+   "scientific": "Tradescantia albiflora",
+   "aliases": "nanouk",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "colgante",
+   "kind": "potus",
+   "varieties": [
+    "Nanouk",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Hiedra",
+   "scientific": "Hedera helix",
+   "aliases": "hiedra común, yedra",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "colgante",
+   "kind": "potus",
+   "varieties": [
+    "Verde",
+    "Variegata",
+    "Glacier",
+    "Goldchild",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Hoya",
+   "scientific": "Hoya carnosa",
+   "aliases": "flor de cera",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "colgante",
+   "kind": "potus",
+   "varieties": [
+    "Verde",
+    "Tricolor",
+    "Krimson Queen",
+    "Krimson Princess",
+    "Compacta",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Hoya kerrii",
+   "scientific": "Hoya kerrii",
+   "aliases": "hoya corazón",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "colgante",
+   "kind": "suculenta",
+   "varieties": [
+    "Verde",
+    "Variegata",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Ceropegia",
+   "scientific": "Ceropegia woodii",
+   "aliases": "collar de corazones, rosario",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "colgante",
+   "kind": "potus",
+   "varieties": [
+    "Verde",
+    "Variegata",
+    "Silver Glory",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Collar de perlas",
+   "scientific": "Curio rowleyanus",
+   "aliases": "rosario, senecio rowleyanus",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "colgante",
+   "kind": "suculenta",
+   "varieties": [
+    "Verde",
+    "Variegata",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Collar de delfines",
+   "scientific": "Curio peregrinus",
+   "aliases": "senecio delfín",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "colgante",
+   "kind": "suculenta",
+   "varieties": [
+    "Verde",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Cola de burro",
+   "scientific": "Sedum morganianum",
+   "aliases": "cola de mono, sedum burrito",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "colgante",
+   "kind": "suculenta",
+   "varieties": [
+    "Morganianum",
+    "Burrito",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Peperomia colgante",
+   "scientific": "Peperomia prostrata",
+   "aliases": "collar de tortuga",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "colgante",
+   "kind": "potus",
+   "varieties": [
+    "Prostrata",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Monstera adansonii",
+   "scientific": "Monstera adansonii",
+   "aliases": "monstera de agujeros, monkey mask",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "colgante",
+   "kind": "monstera",
+   "varieties": [
+    "Verde",
+    "Archipiélago",
+    "Narrow Form",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Singonio",
+   "scientific": "Syngonium podophyllum",
+   "aliases": "syngonium, cabeza de flecha",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "colgante",
+   "kind": "potus",
+   "varieties": [
+    "White Butterfly",
+    "Neon Robusta",
+    "Pink Allusion",
+    "Three Kings",
+    "Albo",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Rhaphidophora",
+   "scientific": "Rhaphidophora tetrasperma",
+   "aliases": "mini monstera",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "colgante",
+   "kind": "monstera",
+   "varieties": [
+    "Verde",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Dipladenia",
+   "scientific": "Mandevilla sanderi",
+   "aliases": "mandevilla",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Roja",
+    "Rosada",
+    "Blanca",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Jazmín",
+   "scientific": "Jasminum polyanthum",
+   "aliases": "jazmín de invierno",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Polyanthum",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Jazmín de leche",
+   "scientific": "Trachelospermum jasminoides",
+   "aliases": "falso jazmín, rinconsperma",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Verde",
+    "Variegado",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Buganvilia",
+   "scientific": "Bougainvillea spectabilis",
+   "aliases": "bugambilia, santa rita",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Fucsia",
+    "Blanca",
+    "Naranja",
+    "Roja",
+    "Variegada",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Copihue",
+   "scientific": "Lapageria rosea",
+   "aliases": "",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Rojo",
+    "Rosado",
+    "Blanco",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Pasionaria",
+   "scientific": "Passiflora caerulea",
+   "aliases": "flor de la pasión, mburucuyá",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Caerulea",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Ojo de poeta",
+   "scientific": "Thunbergia alata",
+   "aliases": "ojo de poeta, susana de ojos negros",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Naranja",
+    "Amarilla",
+    "Blanca",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Monstera",
+   "scientific": "Monstera deliciosa",
+   "aliases": "costilla de adán, costilla de vaca",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Deliciosa",
+    "Thai Constellation",
+    "Albo Variegata",
+    "Aurea",
+    "Borsigiana",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Filodendro",
+   "scientific": "Philodendron bipinnatifidum",
+   "aliases": "philodendron selloum, guaimbé",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Selloum",
+    "Xanadu",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Filodendro birkin",
+   "scientific": "Philodendron 'Birkin'",
+   "aliases": "birkin",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Birkin",
+    "White Wave",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Filodendro rojo",
+   "scientific": "Philodendron erubescens",
+   "aliases": "philodendron imperial",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Imperial Red",
+    "Imperial Green",
+    "Pink Princess",
+    "Prince of Orange",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Calathea",
+   "scientific": "Goeppertia orbifolia",
+   "aliases": "calathea orbifolia",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Orbifolia",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Calathea ornata",
+   "scientific": "Goeppertia ornata",
+   "aliases": "calathea rayada",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Ornata",
+    "Sanderiana",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Calathea makoyana",
+   "scientific": "Goeppertia makoyana",
+   "aliases": "planta pavo real",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Makoyana",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Calathea rufibarba",
+   "scientific": "Goeppertia rufibarba",
+   "aliases": "terciopelo",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Rufibarba",
+    "Blue Grass",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Calathea lancifolia",
+   "scientific": "Goeppertia insignis",
+   "aliases": "calathea serpiente",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Lancifolia",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Maranta",
+   "scientific": "Maranta leuconeura",
+   "aliases": "planta que reza, planta oración",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Fascinator Tricolor",
+    "Kerchoveana",
+    "Lemon Lime",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Ctenanthe",
+   "scientific": "Ctenanthe burle-marxii",
+   "aliases": "ctenanthe",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Burle-marxii",
+    "Amagris",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Ficus lira",
+   "scientific": "Ficus lyrata",
+   "aliases": "ficus pandurata, ficus hoja de violín",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Lyrata",
+    "Bambino",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Gomero",
+   "scientific": "Ficus elastica",
+   "aliases": "ficus elastica, árbol del caucho",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Robusta",
+    "Burgundy",
+    "Tineke",
+    "Ruby",
+    "Belize",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Ficus benjamina",
+   "scientific": "Ficus benjamina",
+   "aliases": "benjamín",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Verde",
+    "Starlight",
+    "Kinky",
+    "Danielle",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Alocasia",
+   "scientific": "Alocasia amazonica",
+   "aliases": "alocasia polly, oreja de elefante",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Polly",
+    "Bambino",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Alocasia zebrina",
+   "scientific": "Alocasia zebrina",
+   "aliases": "",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Zebrina",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Alocasia macrorrhizos",
+   "scientific": "Alocasia macrorrhizos",
+   "aliases": "oreja de elefante gigante",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Verde",
+    "Stingray",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Colocasia",
+   "scientific": "Colocasia esculenta",
+   "aliases": "taro, oreja de elefante",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Verde",
+    "Black Magic",
+    "Mojito",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Strelitzia",
+   "scientific": "Strelitzia reginae",
+   "aliases": "ave del paraíso",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Reginae",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Strelitzia nicolai",
+   "scientific": "Strelitzia nicolai",
+   "aliases": "ave del paraíso blanca",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Nicolai",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Costilla de dragón",
+   "scientific": "Dracaena fragrans",
+   "aliases": "palo de agua, tronco del brasil",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Massangeana",
+    "Lemon Lime",
+    "Janet Craig",
+    "Compacta",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Dracena marginata",
+   "scientific": "Dracaena marginata",
+   "aliases": "drácena de madagascar",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Verde",
+    "Bicolor",
+    "Tricolor",
+    "Colorama",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Sansevieria",
+   "scientific": "Dracaena trifasciata",
+   "aliases": "lengua de suegra, espada de san jorge",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol",
+    "indirecta",
+    "poca"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Laurentii",
+    "Hahnii",
+    "Moonshine",
+    "Zeylanica",
+    "Black Gold",
+    "Whale Fin",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Sansevieria cilíndrica",
+   "scientific": "Dracaena angolensis",
+   "aliases": "sansevieria cylindrica",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "sol",
+    "indirecta",
+    "poca"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Cylindrica",
+    "Boncel",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Zamioculca",
+   "scientific": "Zamioculcas zamiifolia",
+   "aliases": "zz, planta zamia",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Verde",
+    "Raven",
+    "Zenzi",
+    "Variegata",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Aspidistra",
+   "scientific": "Aspidistra elatior",
+   "aliases": "pilistra, hoja de salón",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "poca"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Verde",
+    "Variegata",
+    "Milky Way",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Aglaonema",
+   "scientific": "Aglaonema commutatum",
+   "aliases": "café de salón",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Silver Bay",
+    "Maria",
+    "Red Valentine",
+    "Pink Star",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Dieffenbachia",
+   "scientific": "Dieffenbachia seguine",
+   "aliases": "difenbaquia",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Camille",
+    "Tropic Snow",
+    "Reflector",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Spathiphyllum",
+   "scientific": "Spathiphyllum wallisii",
+   "aliases": "cuna de moisés, espatifilo",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Wallisii",
+    "Sensation",
+    "Domino",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Anturio",
+   "scientific": "Anthurium andraeanum",
+   "aliases": "anthurium, flor de flamenco",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Rojo",
+    "Rosado",
+    "Blanco",
+    "Negro",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Croton",
+   "scientific": "Codiaeum variegatum",
+   "aliases": "crotón",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Petra",
+    "Mammy",
+    "Gold Dust",
+    "Zanzibar",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Schefflera",
+   "scientific": "Heptapleurum arboricola",
+   "aliases": "cheflera, árbol paraguas",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Verde",
+    "Gold Capella",
+    "Variegata",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Kentia",
+   "scientific": "Howea forsteriana",
+   "aliases": "palmera kentia",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "finas",
+   "kind": "helecho",
+   "varieties": [
+    "Forsteriana",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Palmera de salón",
+   "scientific": "Chamaedorea elegans",
+   "aliases": "camedorea",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "finas",
+   "kind": "helecho",
+   "varieties": [
+    "Elegans",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Areca",
+   "scientific": "Dypsis lutescens",
+   "aliases": "palmera bambú",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "finas",
+   "kind": "helecho",
+   "varieties": [
+    "Lutescens",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Pata de elefante",
+   "scientific": "Beaucarnea recurvata",
+   "aliases": "nolina",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "finas",
+   "kind": "helecho",
+   "varieties": [
+    "Recurvata",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Yuca",
+   "scientific": "Yucca elephantipes",
+   "aliases": "yuca de interior",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Verde",
+    "Jewel",
+    "Silver Star",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Peperomia",
+   "scientific": "Peperomia obtusifolia",
+   "aliases": "peperomia hoja de goma",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "grandes",
+   "kind": "suculenta",
+   "varieties": [
+    "Verde",
+    "Variegata",
+    "Marble",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Peperomia sandía",
+   "scientific": "Peperomia argyreia",
+   "aliases": "peperomia watermelon",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "suculenta",
+   "varieties": [
+    "Argyreia",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Peperomia caperata",
+   "scientific": "Peperomia caperata",
+   "aliases": "",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "grandes",
+   "kind": "suculenta",
+   "varieties": [
+    "Verde",
+    "Rosso",
+    "Silver Ripple",
+    "Lilian",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Pilea",
+   "scientific": "Pilea peperomioides",
+   "aliases": "planta china del dinero, planta moneda",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "suculenta",
+   "varieties": [
+    "Verde",
+    "Mojito",
+    "Sugar",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Fitonia",
+   "scientific": "Fittonia albivenis",
+   "aliases": "planta mosaico",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "grandes",
+   "kind": "helecho",
+   "varieties": [
+    "Blanca",
+    "Roja",
+    "Rosada",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Hipoestes",
+   "scientific": "Hypoestes phyllostachya",
+   "aliases": "planta de lunares",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "helecho",
+   "varieties": [
+    "Rosada",
+    "Roja",
+    "Blanca",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Begonia maculata",
+   "scientific": "Begonia maculata",
+   "aliases": "begonia lunares, begonia ala de ángel",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Wightii",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Begonia rex",
+   "scientific": "Begonia rex",
+   "aliases": "begonia rex",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "monstera",
+   "varieties": [
+    "Escargot",
+    "Fireworks",
+    "Red Kiss",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Begonia",
+   "scientific": "Begonia semperflorens",
+   "aliases": "flor de azúcar",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Roja",
+    "Rosada",
+    "Blanca",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Oxalis",
+   "scientific": "Oxalis triangularis",
+   "aliases": "trébol púrpura, falso trébol",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "helecho",
+   "varieties": [
+    "Púrpura",
+    "Verde",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Cóleo",
+   "scientific": "Coleus scutellarioides",
+   "aliases": "coleus",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "helecho",
+   "varieties": [
+    "Kong",
+    "Wizard",
+    "Black Dragon",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Bromelia",
+   "scientific": "Guzmania lingulata",
+   "aliases": "guzmania",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Roja",
+    "Amarilla",
+    "Naranja",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Tillandsia",
+   "scientific": "Tillandsia ionantha",
+   "aliases": "clavel del aire",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Ionantha",
+    "Xerographica",
+    "Stricta",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Helecho de Boston",
+   "scientific": "Nephrolepis exaltata",
+   "aliases": "helecho espada, helecho común",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "finas",
+   "kind": "helecho",
+   "varieties": [
+    "Bostoniensis",
+    "Rizado",
+    "Fluffy Ruffles",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Culantrillo",
+   "scientific": "Adiantum raddianum",
+   "aliases": "helecho culantrillo, cabello de venus",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "finas",
+   "kind": "helecho",
+   "varieties": [
+    "Raddianum",
+    "Fragrans",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Asplenio",
+   "scientific": "Asplenium nidus",
+   "aliases": "nido de ave",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "grandes",
+   "kind": "helecho",
+   "varieties": [
+    "Nidus",
+    "Crispy Wave",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Helecho cuerno de alce",
+   "scientific": "Platycerium bifurcatum",
+   "aliases": "cuerno de ciervo",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "finas",
+   "kind": "helecho",
+   "varieties": [
+    "Bifurcatum",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Esparraguera",
+   "scientific": "Asparagus setaceus",
+   "aliases": "helecho plumoso, asparagus plumosus",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "finas",
+   "kind": "helecho",
+   "varieties": [
+    "Setaceus",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Esparraguera colgante",
+   "scientific": "Asparagus densiflorus",
+   "aliases": "asparagus sprengeri",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "colgante",
+   "kind": "helecho",
+   "varieties": [
+    "Sprengeri",
+    "Myersii",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Palito de agua",
+   "scientific": "Dracaena sanderiana",
+   "aliases": "bambú de la suerte",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "finas",
+   "kind": "helecho",
+   "varieties": [
+    "Verde",
+    "Dorado",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Papiro",
+   "scientific": "Cyperus papyrus",
+   "aliases": "",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "finas",
+   "kind": "helecho",
+   "varieties": [
+    "Papyrus",
+    "Alternifolius",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Cinta japonesa",
+   "scientific": "Ophiopogon japonicus",
+   "aliases": "barba de serpiente",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "finas",
+   "kind": "helecho",
+   "varieties": [
+    "Verde",
+    "Negro",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Echeveria",
+   "scientific": "Echeveria elegans",
+   "aliases": "rosa de alabastro",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Elegans",
+    "Lola",
+    "Perle von Nürnberg",
+    "Black Prince",
+    "Topsy Turvy",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Echeveria pulvinata",
+   "scientific": "Echeveria pulvinata",
+   "aliases": "echeveria terciopelo",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Pulvinata",
+    "Ruby",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Graptopetalum",
+   "scientific": "Graptopetalum paraguayense",
+   "aliases": "planta fantasma",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Paraguayense",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Árbol de jade",
+   "scientific": "Crassula ovata",
+   "aliases": "planta del dinero, jade",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Verde",
+    "Gollum",
+    "Hobbit",
+    "Tricolor",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Crassula perforata",
+   "scientific": "Crassula perforata",
+   "aliases": "collar de botones",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Perforata",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Aloe vera",
+   "scientific": "Aloe vera",
+   "aliases": "sábila, aloe",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Vera",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Aloe",
+   "scientific": "Aloe arborescens",
+   "aliases": "aloe candelabro",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Arborescens",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Haworthia",
+   "scientific": "Haworthiopsis attenuata",
+   "aliases": "haworthia cebra",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Attenuata",
+    "Fasciata",
+    "Cooperi",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Gasteria",
+   "scientific": "Gasteria carinata",
+   "aliases": "lengua de buey",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Carinata",
+    "Little Warty",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Kalanchoe",
+   "scientific": "Kalanchoe blossfeldiana",
+   "aliases": "calanchoe",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "suculenta",
+   "varieties": [
+    "Roja",
+    "Amarilla",
+    "Rosada",
+    "Naranja",
+    "Blanca",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Kalanchoe tomentosa",
+   "scientific": "Kalanchoe tomentosa",
+   "aliases": "orejas de gato, planta panda",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Tomentosa",
+    "Chocolate Soldier",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Siempreviva",
+   "scientific": "Sempervivum tectorum",
+   "aliases": "sempervivum",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Tectorum",
+    "Arachnoideum",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Sedum",
+   "scientific": "Sedum rubrotinctum",
+   "aliases": "dedos de dama, frijolito",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Rubrotinctum",
+    "Aurora",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Aeonium",
+   "scientific": "Aeonium arboreum",
+   "aliases": "rosa negra",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Verde",
+    "Zwartkop",
+    "Kiwi",
+    "Sunburst",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Portulacaria",
+   "scientific": "Portulacaria afra",
+   "aliases": "árbol de la abundancia, jade elefante",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Afra",
+    "Variegata",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Senecio azul",
+   "scientific": "Curio repens",
+   "aliases": "senecio serpens",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Repens",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Agave",
+   "scientific": "Agave americana",
+   "aliases": "pita, maguey",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "suculenta",
+   "varieties": [
+    "Americana",
+    "Marginata",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Cactus de navidad",
+   "scientific": "Schlumbergera truncata",
+   "aliases": "flor de mayo, santa teresita",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "flor",
+   "kind": "cactus",
+   "varieties": [
+    "Roja",
+    "Rosada",
+    "Blanca",
+    "Fucsia",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Ripsalis",
+   "scientific": "Rhipsalis baccifera",
+   "aliases": "cactus muérdago",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "colgante",
+   "kind": "cactus",
+   "varieties": [
+    "Baccifera",
+    "Cereuscula",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Epiphyllum",
+   "scientific": "Disocactus anguliger",
+   "aliases": "cactus zigzag, espina de pescado",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "colgante",
+   "kind": "cactus",
+   "varieties": [
+    "Anguliger",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Mammillaria",
+   "scientific": "Mammillaria elongata",
+   "aliases": "dedos de dama",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "cactus",
+   "varieties": [
+    "Elongata",
+    "Cristata",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Mammillaria gracilis",
+   "scientific": "Mammillaria gracilis",
+   "aliases": "",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "cactus",
+   "varieties": [
+    "Fragilis",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Cactus estrella",
+   "scientific": "Astrophytum asterias",
+   "aliases": "astrophytum",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "cactus",
+   "varieties": [
+    "Asterias",
+    "Myriostigma",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Cactus luna",
+   "scientific": "Gymnocalycium mihanovichii",
+   "aliases": "cactus injertado",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "suculenta",
+   "kind": "cactus",
+   "varieties": [
+    "Rojo",
+    "Amarillo",
+    "Naranja",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Opuntia",
+   "scientific": "Opuntia microdasys",
+   "aliases": "orejas de conejo",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "cactus",
+   "varieties": [
+    "Microdasys",
+    "Albata",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Euphorbia",
+   "scientific": "Euphorbia trigona",
+   "aliases": "cactus catedral",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "cactus",
+   "varieties": [
+    "Verde",
+    "Rubra",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Corona de cristo",
+   "scientific": "Euphorbia milii",
+   "aliases": "corona de espinas",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "cactus",
+   "varieties": [
+    "Roja",
+    "Amarilla",
+    "Rosada",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Cereus",
+   "scientific": "Cereus repandus",
+   "aliases": "cactus columnar",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "suculenta",
+   "kind": "cactus",
+   "varieties": [
+    "Repandus",
+    "Monstruoso",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Lavanda",
+   "scientific": "Lavandula angustifolia",
+   "aliases": "lavanda inglesa",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Hidcote",
+    "Munstead",
+    "Blanca",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Lavanda francesa",
+   "scientific": "Lavandula stoechas",
+   "aliases": "cantueso",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Stoechas",
+    "Anouk",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Lavanda dentata",
+   "scientific": "Lavandula dentata",
+   "aliases": "alhucema rizada",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Dentata",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Cardenal",
+   "scientific": "Pelargonium zonale",
+   "aliases": "geranio, cardenal",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Rojo",
+    "Rosado",
+    "Blanco",
+    "Fucsia",
+    "Salmón",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Cardenal hiedra",
+   "scientific": "Pelargonium peltatum",
+   "aliases": "geranio hiedra",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "colgante",
+   "kind": "lavanda",
+   "varieties": [
+    "Rojo",
+    "Rosado",
+    "Blanco",
+    "Lila",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Geranio de olor",
+   "scientific": "Pelargonium graveolens",
+   "aliases": "malva de olor",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Graveolens",
+    "Citronela",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Rosa",
+   "scientific": "Rosa",
+   "aliases": "rosal",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Roja",
+    "Blanca",
+    "Amarilla",
+    "Rosada",
+    "Miniatura",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Hortensia",
+   "scientific": "Hydrangea macrophylla",
+   "aliases": "",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Azul",
+    "Rosada",
+    "Blanca",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Clivia",
+   "scientific": "Clivia miniata",
+   "aliases": "",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "indirecta",
+    "poca"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Naranja",
+    "Amarilla",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Orquídea",
+   "scientific": "Phalaenopsis",
+   "aliases": "orquídea mariposa",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Blanca",
+    "Rosada",
+    "Morada",
+    "Amarilla",
+    "Mini",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Cala",
+   "scientific": "Zantedeschia aethiopica",
+   "aliases": "lirio de agua, cartucho",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Blanca",
+    "Amarilla",
+    "Rosada",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Agapanto",
+   "scientific": "Agapanthus africanus",
+   "aliases": "lirio africano",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Azul",
+    "Blanco",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Alstroemeria",
+   "scientific": "Alstroemeria aurea",
+   "aliases": "lirio del campo, mariposa del campo",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Naranja",
+    "Rosada",
+    "Blanca",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Fucsia",
+   "scientific": "Fuchsia magellanica",
+   "aliases": "chilco",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Magellanica",
+    "Híbrida",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Margarita",
+   "scientific": "Argyranthemum frutescens",
+   "aliases": "margarita de los canarios",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Blanca",
+    "Amarilla",
+    "Rosada",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Gazania",
+   "scientific": "Gazania rigens",
+   "aliases": "",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Naranja",
+    "Amarilla",
+    "Roja",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Petunia",
+   "scientific": "Petunia × atkinsiana",
+   "aliases": "",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Morada",
+    "Rosada",
+    "Blanca",
+    "Roja",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Clavel",
+   "scientific": "Dianthus caryophyllus",
+   "aliases": "",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Rojo",
+    "Rosado",
+    "Blanco",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Violeta africana",
+   "scientific": "Streptocarpus ionanthus",
+   "aliases": "saintpaulia",
+   "where": [
+    "interior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Morada",
+    "Rosada",
+    "Blanca",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Ciclamen",
+   "scientific": "Cyclamen persicum",
+   "aliases": "violeta de los alpes",
+   "where": [
+    "interior",
+    "exterior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Rojo",
+    "Rosado",
+    "Blanco",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Azalea",
+   "scientific": "Rhododendron simsii",
+   "aliases": "",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Rosada",
+    "Blanca",
+    "Roja",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Camelia",
+   "scientific": "Camellia japonica",
+   "aliases": "",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "indirecta"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Roja",
+    "Rosada",
+    "Blanca",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Romero",
+   "scientific": "Salvia rosmarinus",
+   "aliases": "",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "finas",
+   "kind": "lavanda",
+   "varieties": [
+    "Erecto",
+    "Rastrero",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Menta",
+   "scientific": "Mentha spicata",
+   "aliases": "hierbabuena",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "helecho",
+   "varieties": [
+    "Spicata",
+    "Piperita",
+    "Chocolate",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Albahaca",
+   "scientific": "Ocimum basilicum",
+   "aliases": "",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "grandes",
+   "kind": "helecho",
+   "varieties": [
+    "Genovesa",
+    "Morada",
+    "Limón",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Cedrón",
+   "scientific": "Aloysia citrodora",
+   "aliases": "hierba luisa",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "finas",
+   "kind": "lavanda",
+   "varieties": [
+    "Citrodora",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Salvia",
+   "scientific": "Salvia officinalis",
+   "aliases": "salvia común",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "grandes",
+   "kind": "lavanda",
+   "varieties": [
+    "Officinalis",
+    "Púrpura",
+    "Tricolor",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Boldo",
+   "scientific": "Peumus boldus",
+   "aliases": "",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol",
+    "indirecta"
+   ],
+   "form": "grandes",
+   "kind": "helecho",
+   "varieties": [
+    "Boldus",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Quillay",
+   "scientific": "Quillaja saponaria",
+   "aliases": "",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "grandes",
+   "kind": "helecho",
+   "varieties": [
+    "Saponaria",
+    "Sin variedad"
+   ]
+  },
+  {
+   "name": "Añañuca",
+   "scientific": "Rhodophiala phycelloides",
+   "aliases": "",
+   "where": [
+    "exterior"
+   ],
+   "light": [
+    "sol"
+   ],
+   "form": "flor",
+   "kind": "lavanda",
+   "varieties": [
+    "Roja",
+    "Amarilla",
+    "Sin variedad"
+   ]
+  }
+ ],
+ "banned": [
+  {
+   "name": "Cannabis",
+   "scientific": "Cannabis sativa",
+   "aliases": "marihuana, mota, weed, cogollo, flores",
+   "reason": "Sustancia controlada"
+  },
+  {
+   "name": "San Pedro",
+   "scientific": "Trichocereus pachanoi",
+   "aliases": "huachuma, aguacolla, echinopsis pachanoi",
+   "reason": "Cactus psicoactivo"
+  },
+  {
+   "name": "Peyote",
+   "scientific": "Lophophora williamsii",
+   "aliases": "jícuri",
+   "reason": "Cactus psicoactivo"
+  },
+  {
+   "name": "Salvia divinorum",
+   "scientific": "Salvia divinorum",
+   "aliases": "salvia de los adivinos",
+   "reason": "Planta psicoactiva"
+  },
+  {
+   "name": "Floripondio",
+   "scientific": "Brugmansia arborea",
+   "aliases": "brugmansia, borrachero",
+   "reason": "Planta psicoactiva y tóxica"
+  },
+  {
+   "name": "Chamico",
+   "scientific": "Datura stramonium",
+   "aliases": "datura, estramonio",
+   "reason": "Planta psicoactiva y tóxica"
+  },
+  {
+   "name": "Amapola del opio",
+   "scientific": "Papaver somniferum",
+   "aliases": "adormidera",
+   "reason": "Sustancia controlada"
+  },
+  {
+   "name": "Coca",
+   "scientific": "Erythroxylum coca",
+   "aliases": "hoja de coca",
+   "reason": "Sustancia controlada"
+  },
+  {
+   "name": "Ayahuasca",
+   "scientific": "Banisteriopsis caapi",
+   "aliases": "yagé",
+   "reason": "Planta psicoactiva"
+  },
+  {
+   "name": "Chacruna",
+   "scientific": "Psychotria viridis",
+   "aliases": "",
+   "reason": "Planta psicoactiva"
+  },
+  {
+   "name": "Jurema",
+   "scientific": "Mimosa tenuiflora",
+   "aliases": "mimosa hostilis",
+   "reason": "Planta psicoactiva"
+  },
+  {
+   "name": "Kratom",
+   "scientific": "Mitragyna speciosa",
+   "aliases": "",
+   "reason": "Planta psicoactiva"
+  },
+  {
+   "name": "Copiapoa",
+   "scientific": "Copiapoa cinerea",
+   "aliases": "copiapoa",
+   "reason": "Cactus nativo protegido (CITES)"
+  },
+  {
+   "name": "Eriosyce",
+   "scientific": "Eriosyce subgibbosa",
+   "aliases": "",
+   "reason": "Cactus nativo protegido"
+  },
+  {
+   "name": "Espinillo",
+   "scientific": "Ulex europaeus",
+   "aliases": "tojo, aulaga",
+   "reason": "Especie invasora"
+  },
+  {
+   "name": "Zarzamora",
+   "scientific": "Rubus ulmifolius",
+   "aliases": "mora",
+   "reason": "Especie invasora"
+  },
+  {
+   "name": "Aromo",
+   "scientific": "Acacia dealbata",
+   "aliases": "mimosa",
+   "reason": "Especie invasora"
+  },
+  {
+   "name": "Retamilla",
+   "scientific": "Teline monspessulana",
+   "aliases": "retamo",
+   "reason": "Especie invasora"
+  },
+  {
+   "name": "Jacinto de agua",
+   "scientific": "Pontederia crassipes",
+   "aliases": "camalote, eichhornia",
+   "reason": "Especie invasora acuática"
+  }
+ ]
+}
