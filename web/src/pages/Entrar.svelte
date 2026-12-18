@@ -2,6 +2,7 @@
   import { pb, errorText } from '../lib/pb.js';
   import { go } from '../lib/router.svelte.js';
   import Logo from '../lib/Logo.svelte';
+  import ThemeToggle from '../lib/ThemeToggle.svelte';
   import PlantArt from '../lib/PlantArt.svelte';
 
   let mode = $state(location.hash.includes('modo=registro') ? 'registro' : 'entrar');
@@ -64,7 +65,10 @@
 </script>
 
 <main class="screen">
-  <Logo />
+  <div class="between">
+    <Logo />
+    <ThemeToggle />
+  </div>
   <div class="between head">
     <div class="titles">
       <span class="label">{mode === 'registro' ? 'Cuenta nueva' : 'Bienvenida de vuelta'}</span>
@@ -127,9 +131,9 @@
   .titles { display: flex; flex-direction: column; gap: 8px; }
   .tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border: 1.5px solid var(--ink); border-radius: var(--radius); overflow: hidden; }
   .tabs button { min-height: 44px; border: 0; background: transparent; font: 400 12px var(--mono); letter-spacing: 1.5px; text-transform: uppercase; }
-  .tabs button[aria-selected='true'] { background: var(--ink); color: #fff; }
+  .tabs button[aria-selected='true'] { background: var(--ink); color: var(--paper); }
   .form { display: flex; flex-direction: column; gap: 14px; }
-  .loc { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: var(--radius); background: var(--leaf); color: var(--green); }
+  .loc { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: var(--radius); background: var(--leaf); color: var(--green-text); }
   .loc-text { flex: 1; display: flex; flex-direction: column; gap: 2px; color: var(--ink); }
   .loc-text b { font-weight: 500; font-size: 15px; }
   .loc-text span { font-size: 13px; color: var(--body); }

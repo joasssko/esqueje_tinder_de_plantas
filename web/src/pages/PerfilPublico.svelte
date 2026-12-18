@@ -47,6 +47,13 @@
       <div class="card stat"><b>{person.exchanges}</b><span class="label">{person.exchanges === 1 ? 'Intercambio hecho' : 'Intercambios hechos'}</span></div>
     </div>
 
+    {#if person.tip}
+      <section class="card dato">
+        <span class="label">El dato de la señora de las plantas</span>
+        <p>“{person.tip}”</p>
+      </section>
+    {/if}
+
     <section class="block">
       <span class="label">Busca</span>
       {#if person.wants.length}
@@ -99,7 +106,7 @@
   .top { display: flex; align-items: center; gap: 8px; }
   .icon { width: 40px; height: 40px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; color: var(--ink); margin-left: -8px; }
   .head { display: flex; align-items: center; gap: 14px; }
-  .avatar { width: 64px; height: 64px; flex: none; border-radius: 50%; background: var(--leaf); color: var(--green); display: flex; align-items: center; justify-content: center; font: 500 28px var(--display); }
+  .avatar { width: 64px; height: 64px; flex: none; border-radius: 50%; background: var(--leaf); color: var(--green-text); display: flex; align-items: center; justify-content: center; font: 500 28px var(--display); }
   .head p { margin: 4px 0 0; }
   .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .stat { display: flex; flex-direction: column; gap: 4px; }
@@ -107,7 +114,7 @@
   .block { display: flex; flex-direction: column; gap: 10px; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .pill { padding: 5px 11px; border-radius: 14px; background: var(--leaf); font-size: 14px; }
-  .pill.soft { background: #fff; border: 1px solid var(--line-2); }
+  .pill.soft { background: var(--white); border: 1px solid var(--line-2); }
   .garden { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
   .plant { display: flex; gap: 12px; align-items: flex-start; padding: 10px; }
   .ph { width: 96px; height: 96px; flex: none; border: 0; padding: 0; border-radius: 8px; overflow: hidden; background: var(--leaf); display: flex; align-items: center; justify-content: center; cursor: zoom-in; }
@@ -115,7 +122,9 @@
   .txt { display: flex; flex-direction: column; gap: 3px; min-width: 0; padding-top: 2px; }
   .txt b { font: 500 17px var(--display); }
   .note { margin: 4px 0 0; font-size: 14px; color: var(--body); }
+  .dato { display: flex; flex-direction: column; gap: 6px; background: var(--leaf); border: 0; }
+  .dato p { margin: 0; font: 400 17px/1.4 var(--display); }
   .zoom { position: fixed; inset: 0; z-index: 30; border: 0; background: rgba(28, 33, 27, .92); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 20px; cursor: zoom-out; }
   .zoom img { max-width: 100%; max-height: 80vh; border-radius: 10px; }
-  .cap { color: #fff; font-size: 15px; }
+  .cap { color: var(--on-accent); font-size: 15px; }
 </style>

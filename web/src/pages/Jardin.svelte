@@ -1,4 +1,5 @@
 <script>
+  import ThemeToggle from '../lib/ThemeToggle.svelte';
   import { pb, errorText, fileUrl } from '../lib/pb.js';
   import { session } from '../lib/session.svelte.js';
   import Nav from '../lib/Nav.svelte';
@@ -39,6 +40,7 @@
       <span class="label">Mi jardín · {plants.length} de 3</span>
       <h1>Lo que tienes para <span class="mark">soltar</span></h1>
     </div>
+    <ThemeToggle />
   </div>
 
   {#if error}<p class="error" role="alert">{error}</p>{/if}
@@ -68,7 +70,7 @@
       {#each Array(Math.max(0, 3 - plants.length)) as _, i}
         <li class="slot">
           <a href="#/jardin/nueva" class="slot-link">
-            <PlantArt kind={['potus', 'lavanda', 'suculenta'][(plants.length + i) % 3]} size={64} pot="#F6F3EC" />
+            <PlantArt kind={['potus', 'lavanda', 'suculenta'][(plants.length + i) % 3]} size={64} pot="var(--paper-2)" />
             <span><b>Maceta libre</b><br /><span class="hint">Suma una planta para intercambiar</span></span>
           </a>
         </li>

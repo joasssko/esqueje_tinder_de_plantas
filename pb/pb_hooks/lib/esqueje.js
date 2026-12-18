@@ -166,7 +166,18 @@ function push(userId, data) {
   $webpush.notify(userId, JSON.stringify(data));
 }
 
+/** ¿Está activo el modo "Todo el mundo"? (colección ajustes, editable en /_/) */
+function worldEnabled(app) {
+  try {
+    const r = app.findRecordsByFilter("ajustes", "", "", 1, 0);
+    return r.length ? r[0].getBool("todo_el_mundo") : false;
+  } catch (_) {
+    return false;
+  }
+}
+
 module.exports = {
+  worldEnabled,
   matchCard, push,
   MAX_ACTIVE_PLANTS, FEED_LIMIT,
   roundLocation, activePlantsCount, isLocked, plantCard, fileUrl, findTerms, norm, matchSpecies,

@@ -156,8 +156,11 @@ routerAdd("GET", "/api/esqueje/feed", (e) => {
   const L = require(`${__hooks}/lib/esqueje.js`);
   const me = e.auth;
   const loc = me.get("location") || {};
-  let km = parseFloat(e.request.url.query().get("km") || "5");
-  if (!isFinite(km) || km <= 0) km = 5;
+  const kmParam = e.request.url.query().get("km") || "1";
+  // "all" = Todo el mundo, solo si está activo en ajustes; si no, vuelve a 1 km.
+  const world = kmParam === "all" && L.worldEnabled(e.app);
+  let km = parseFloat(kmParam);
+  if (!isFinite(km) || km <= 0) km = 1;
   km = Math.min(km, 50);
   const hasLoc = !(Number(loc.lat) === 0 && Number(loc.lon) === 0);
 
@@ -168,7 +171,7 @@ routerAdd("GET", "/api/esqueje/feed", (e) => {
 
   let filter = "status = 'active' && owner != {:me} && owner.banned = false";
   const params = { me: me.id };
-  if (hasLoc) {
+  if (hasLoc && !world) {
     filter += " && geoDistance(owner.location.lon, owner.location.lat, {:lon}, {:lat}) <= {:km}";
     params.lon = Number(loc.lon);
     params.lat = Number(loc.lat);
@@ -207,12 +210,13 @@ routerAdd("GET", "/api/esqueje/feed", (e) => {
       comuna: u.getString("comuna"),
       distance: distance,
       wants: u.get("wants") || [],
+      tip: u.getString("tip"),
       exchanges: exchanges,
       plants: gardens[id].plants,
     });
   }
   out.sort((a, b) => (a.distance ?? 999) - (b.distance ?? 999));
-  return e.json(200, { km: km, located: hasLoc, gardens: out.slice(0, L.FEED_LIMIT) });
+  return e.json(200, { km: world ? "all" : km, located: hasLoc, gardens: out.slice(0, L.FEED_LIMIT) });
 }, $apis.requireAuth("users"));
 
 // ---------------------------------------------------------------- swipe
@@ -499,6 +503,7 @@ cronAdd("esqueje_moderacion", "0 * * * *", () => {
   scan("plants", "note", "owner", "plants");
   scan("users", "name", "", "users.name");
   scan("users", "comuna", "", "users.comuna");
+  scan("users", "tip", "", "users.tip");
   scan("varieties", "name", "suggested_by", "varieties");
   if (found) $app.logger().info("moderación: " + found + " registros marcados para revisar");
 });
@@ -597,6 +602,7 @@ routerAdd("GET", "/api/esqueje/people/{id}", (e) => {
     name: u.getString("name") || "Alguien",
     comuna: u.getString("comuna"),
     wants: u.get("wants") || [],
+    tip: u.getString("tip"),
     since: u.getString("created").slice(0, 10),
     exchanges: exchanges,
     plants: plants,
@@ -607,5 +613,6 @@ routerAdd("GET", "/api/esqueje/people/{id}", (e) => {
 // ---------------------------------------------------------------- configuración pública
 routerAdd("GET", "/api/esqueje/config", (e) => {
   const push = typeof $webpush !== "undefined" && $webpush.enabled();
-  return e.json(200, { identify: !!$os.getenv("PLANTNET_API_KEY"), push: push ? $webpush.publicKey() : "" });
+  const L = require(`${__hooks}/lib/esqueje.js`);
+  return e.json(200, { identify: !!$os.getenv("PLANTNET_API_KEY"), push: push ? $webpush.publicKey() : "", world: L.worldEnabled(e.app) });
 });

@@ -26,7 +26,7 @@
 <style>
   nav { position: fixed; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 480px; margin: 0 auto; background: var(--paper); border-top: 1.5px solid var(--ink); padding-bottom: env(safe-area-inset-bottom); z-index: 10; }
   a { min-height: 62px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; text-decoration: none; color: var(--muted); font: 400 10px var(--mono); letter-spacing: 1px; text-transform: uppercase; }
-  a.active { color: var(--green); }
+  a.active { color: var(--green-text); }
   .ico { position: relative; display: inline-flex; }
-  .badge { position: absolute; top: -7px; right: -16px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--clay); color: #fff; font: 500 11px/18px var(--sans); letter-spacing: 0; text-align: center; border: 2px solid var(--paper); box-sizing: content-box; }
+  .badge { position: absolute; top: -7px; right: -16px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--clay); color: var(--on-accent); font: 500 11px/18px var(--sans); letter-spacing: 0; text-align: center; border: 2px solid var(--paper); box-sizing: content-box; }
 </style>

@@ -3,12 +3,25 @@
   import { session } from '../lib/session.svelte.js';
   import { FORM_LABEL } from '../lib/catalog.js';
   import Logo from '../lib/Logo.svelte';
+  import ThemeToggle from '../lib/ThemeToggle.svelte';
   import Nav from '../lib/Nav.svelte';
   import PlantArt from '../lib/PlantArt.svelte';
   import { showMatch } from '../lib/notify.svelte.js';
 
-  const RADII = [3, 5, 10, 25, 50];
-  let km = $state(Number(localStorage.getItem('esqueje.km')) || 5);
+  const BASE_RADII = [1, 3, 5, 10, 25, 50];
+  let world = $state(false); // "Todo el mundo" (modo testing, se activa en /_/ → ajustes)
+  const RADII = $derived(world ? [...BASE_RADII, 'all'] : BASE_RADII);
+  let km = $state(1);
+  const kmLabel = $derived(km === 'all' ? 'Todo el mundo' : `A ${km} km o menos`);
+
+  function savedKm() {
+    let v = null;
+    try { v = localStorage.getItem('esqueje.km'); } catch {}
+    if (v === 'all') return world ? 'all' : 1;
+    const n = Number(v);
+    if (BASE_RADII.includes(n)) return n;
+    return world ? 'all' : 1;
+  }
   let gardens = $state([]);
   let located = $state(true);
   let loading = $state(true);
@@ -31,6 +44,7 @@
     error = '';
     try {
       const res = await pb.send(`/api/esqueje/feed?km=${km}`, {});
+      if (res.km !== km) km = res.km; // si "Todo el mundo" se apagó, el servidor vuelve a 1 km
       gardens = res.gardens;
       located = res.located;
       featured = 0;
@@ -38,11 +52,16 @@
     } catch (err) { error = errorText(err); }
     loading = false;
   }
-  load();
+  async function init() {
+    try { world = !!(await pb.send('/api/esqueje/config', {})).world; } catch {}
+    km = savedKm();
+    load();
+  }
+  init();
 
   function nextRadius() {
     km = RADII[(RADII.indexOf(km) + 1) % RADII.length];
-    localStorage.setItem('esqueje.km', String(km));
+    try { localStorage.setItem('esqueje.km', String(km)); } catch {}
     load();
   }
 
@@ -89,7 +108,10 @@
 <main class="screen with-nav">
   <div class="between">
     <Logo />
-    <button class="chip" onclick={nextRadius} aria-label="Cambiar distancia, ahora {km} km">A {km} km o menos</button>
+    <div class="row tools">
+      <button class="chip" onclick={nextRadius} aria-label="Cambiar distancia, ahora: {kmLabel}">{kmLabel}</button>
+      <ThemeToggle />
+    </div>
   </div>
 
   {#if error}<p class="error" role="alert">{error}</p>{/if}
@@ -104,8 +126,8 @@
     <div class="empty">
       <PlantArt kind="helecho" size={120} />
       <h2>No hay más jardines por aquí</h2>
-      <p>{located ? `Ya viste todo lo que hay a ${km} km. Amplía la distancia o vuelve en unos días.` : 'Activa tu ubicación en Perfil para ver jardines cercanos.'}</p>
-      {#if km < 50}<button class="btn primary" onclick={nextRadius}>Buscar más lejos</button>{/if}
+      <p>{km === 'all' ? 'Ya viste todos los jardines. Vuelve en unos días.' : located ? `Ya viste todo lo que hay a ${km} km. Amplía la distancia o vuelve en unos días.` : 'Activa tu ubicación en Perfil para ver jardines cercanos.'}</p>
+      {#if RADII.indexOf(km) < RADII.length - 1}<button class="btn primary" onclick={nextRadius}>Buscar más lejos</button>{/if}
     </div>
   {:else}
     <!-- svelte-ignore a11y_no_noninteractive_element_interactions, a11y_no_noninteractive_tabindex -->
@@ -140,6 +162,7 @@
           <div class="row wants"><span class="label">Busca</span>{#each garden.wants as w}<span class="pill">{FORM_LABEL[w]}</span>{/each}</div>
         {/if}
         {#if details && plant.note}<p class="note">“{plant.note}”</p>{/if}
+        {#if details && garden.tip}<p class="dato"><span class="label">El dato de {garden.name}</span>“{garden.tip}”</p>{/if}
       </div>
     </article>
 
@@ -149,7 +172,7 @@
       <button class="round" onclick={() => swipe('pass')} disabled={busy} aria-label="Dejar en maceta">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6 L18 18 M18 6 L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" /></svg>
       </button>
-      <button class="round sm" onclick={() => (details = !details)} aria-pressed={details} aria-label="Ver la nota de la planta" disabled={!plant.note}>
+      <button class="round sm" onclick={() => (details = !details)} aria-pressed={details} aria-label="Ver la nota y el dato" disabled={!plant.note && !garden.tip}>
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 11 L12 17 M12 7 L12 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" /><path d="M12 3 A9 9 0 1 1 12 21 A9 9 0 1 1 12 3Z" stroke="currentColor" stroke-width="2" /></svg>
       </button>
       <button class="round like" onclick={() => swipe('like')} disabled={busy} aria-label="Quiero su {plant.species}">
@@ -162,28 +185,30 @@
 
 
 <style>
+  .tools { display: flex; align-items: center; gap: 8px; }
   .tip { text-decoration: none; display: block; }
-  .garden { position: relative; background: #fff; border: 1.5px solid var(--ink); border-radius: 14px; overflow: hidden; box-shadow: 0 12px 28px rgba(28, 33, 27, .12); touch-action: pan-y; user-select: none; transition: transform .25s ease; }
+  .garden { position: relative; background: var(--white); border: 1.5px solid var(--ink); border-radius: 14px; overflow: hidden; box-shadow: 0 12px 28px rgba(28, 33, 27, .12); touch-action: pan-y; user-select: none; transition: transform .25s ease; }
   .garden.dragging { transition: none; }
   .mosaic { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); aspect-ratio: 1 / 1; gap: 3px; background: var(--ink); }
   .mosaic.single { grid-template-columns: 1fr; }
   .big { grid-row: 1 / 3; position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden; }
   .small { position: relative; border: 0; padding: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
   .big img, .small img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
-  .tag { position: absolute; left: 8px; bottom: 8px; padding: 4px 8px; border-radius: 4px; background: #fff; color: var(--ink); font: 400 10px var(--mono); letter-spacing: .5px; text-transform: uppercase; max-width: calc(100% - 16px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .tag.top { top: 8px; bottom: auto; background: var(--green); color: #fff; }
-  .tag.top.right { left: auto; right: 8px; background: #fff; color: var(--ink); border: 1px solid var(--ink); font-size: 9px; }
+  .tag { position: absolute; left: 8px; bottom: 8px; padding: 4px 8px; border-radius: 4px; background: var(--white); color: var(--ink); font: 400 10px var(--mono); letter-spacing: .5px; text-transform: uppercase; max-width: calc(100% - 16px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tag.top { top: 8px; bottom: auto; background: var(--green); color: var(--on-accent); }
+  .tag.top.right { left: auto; right: 8px; background: var(--white); color: var(--ink); border: 1px solid var(--ink); font-size: 9px; }
   .info { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; }
   .wants { flex-wrap: wrap; gap: 6px; }
   .pill { padding: 4px 10px; border-radius: 12px; background: var(--leaf); font-size: 13px; }
   .note { font-size: 14px; }
-  .stamp { position: absolute; top: 20px; z-index: 2; padding: 6px 12px; border: 3px solid; border-radius: 6px; font: 400 16px var(--mono); text-transform: uppercase; background: #fff; }
-  .stamp.like { left: 20px; color: var(--green); transform: rotate(-12deg); }
+  .dato { margin: 4px 0 0; padding: 10px 12px; border-radius: 8px; background: var(--leaf); font-size: 14px; display: flex; flex-direction: column; gap: 4px; }
+  .stamp { position: absolute; top: 20px; z-index: 2; padding: 6px 12px; border: 3px solid; border-radius: 6px; font: 400 16px var(--mono); text-transform: uppercase; background: var(--white); }
+  .stamp.like { left: 20px; color: var(--green-text); transform: rotate(-12deg); }
   .stamp.pass { right: 20px; color: var(--clay-dark); transform: rotate(12deg); }
   .center { text-align: center; }
-  .green { color: var(--green); font-weight: 500; }
+  .green { color: var(--green-text); font-weight: 500; }
   .actions { display: flex; justify-content: center; align-items: center; gap: 22px; }
-  .round { width: 62px; height: 62px; border-radius: 50%; border: 1.5px solid var(--ink); background: #fff; display: flex; align-items: center; justify-content: center; }
+  .round { width: 62px; height: 62px; border-radius: 50%; border: 1.5px solid var(--ink); background: var(--white); display: flex; align-items: center; justify-content: center; }
   .round.sm { width: 48px; height: 48px; background: transparent; }
   .round.like { background: var(--green); border-color: var(--green); }
 </style>

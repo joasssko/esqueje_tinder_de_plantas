@@ -1,10 +1,14 @@
 <script>
+  import ThemeToggle from '../lib/ThemeToggle.svelte';
   import Logo from '../lib/Logo.svelte';
   import PlantArt from '../lib/PlantArt.svelte';
 </script>
 
 <main class="screen">
-  <Logo size={24} />
+  <div class="between">
+    <Logo size={24} />
+    <ThemeToggle />
+  </div>
   <section class="intro">
     <span class="label">Intercambio de plantas cerca de ti</span>
     <h1>Tu planta busca un <span class="mark">nuevo hogar.</span></h1>
@@ -13,8 +17,8 @@
 
   <div class="shelf" aria-hidden="true">
     <PlantArt kind="potus" size={104} />
-    <PlantArt kind="lavanda" size={104} pot="#E3ECD9" />
-    <PlantArt kind="cactus" size={104} pot="#F6F3EC" />
+    <PlantArt kind="lavanda" size={104} pot="var(--leaf)" />
+    <PlantArt kind="cactus" size={104} pot="var(--paper-2)" />
   </div>
 
   <ol class="steps">
@@ -36,7 +40,7 @@
   .steps { list-style: none; margin: 0; padding: 0; }
   .steps li { display: flex; gap: 14px; align-items: baseline; padding: 10px 0; border-bottom: 1.5px dashed var(--line); font-size: 15px; }
   .steps li:last-child { border-bottom: 0; }
-  .steps li span:first-child { font: 400 13px var(--mono); color: var(--green); }
+  .steps li span:first-child { font: 400 13px var(--mono); color: var(--green-text); }
   .steps b { font-weight: 500; }
   .ctas { margin-top: auto; display: flex; flex-direction: column; gap: 10px; }
   .rules { text-align: center; text-decoration: none; min-height: 32px; display: flex; align-items: center; justify-content: center; }

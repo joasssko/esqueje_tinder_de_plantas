@@ -198,7 +198,7 @@
   .chat { max-width: 480px; margin: 0 auto; height: 100dvh; display: flex; flex-direction: column; }
   header { display: flex; align-items: center; gap: 10px; padding: 12px 12px 10px; border-bottom: 1.5px solid var(--ink); }
   .icon { width: 44px; height: 44px; border: 0; background: none; display: flex; align-items: center; justify-content: center; color: var(--ink); }
-  .avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--leaf); color: var(--green); display: flex; align-items: center; justify-content: center; font: 500 18px var(--display); }
+  .avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--leaf); color: var(--green-text); display: flex; align-items: center; justify-content: center; font: 500 18px var(--display); }
   .person { flex: 1; display: flex; align-items: center; gap: 10px; min-width: 0; text-decoration: none; color: var(--ink); }
   .who { flex: 1; display: flex; flex-direction: column; }
   .who b { font: 500 18px var(--display); }
@@ -210,11 +210,11 @@
   .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; align-items: center; }
   .state { min-height: 40px; display: flex; align-items: center; justify-content: center; text-align: center; border-radius: 6px; background: var(--paper-2); font-size: 13px; padding: 0 8px; }
   .state.yes { background: var(--leaf); color: var(--green-dark); }
-  .green { color: var(--green); }
+  .green { color: var(--green-text); }
   .messages { flex: 1; overflow-y: auto; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
   .safety { align-self: center; text-align: center; padding: 6px 12px; border-radius: 12px; background: var(--paper-2); font-size: 12px; }
-  .msg { align-self: flex-start; max-width: 80%; padding: 10px 12px 6px; border-radius: 12px 12px 12px 2px; background: #fff; font-size: 15px; line-height: 1.4; display: flex; flex-direction: column; gap: 2px; overflow-wrap: anywhere; }
-  .msg.me { align-self: flex-end; background: var(--green); color: #fff; border-radius: 12px 12px 2px 12px; }
+  .msg { align-self: flex-start; max-width: 80%; padding: 10px 12px 6px; border-radius: 12px 12px 12px 2px; background: var(--white); font-size: 15px; line-height: 1.4; display: flex; flex-direction: column; gap: 2px; overflow-wrap: anywhere; }
+  .msg.me { align-self: flex-end; background: var(--green); color: var(--on-accent); border-radius: 12px 12px 2px 12px; }
   .msg time { font: 400 10px var(--mono); opacity: .7; align-self: flex-end; }
   .quick { display: flex; gap: 8px; overflow-x: auto; padding: 0 16px 8px; }
   .quick .chip { flex: none; min-height: 36px; font-size: 13px; }

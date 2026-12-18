@@ -38,7 +38,7 @@
 {/if}
 
 <style>
-  .match { position: fixed; inset: 0; z-index: 30; background: var(--green); color: #fff; display: flex; flex-direction: column; align-items: center; gap: 20px; padding: 40px 24px calc(28px + env(safe-area-inset-bottom)); text-align: center; overflow: hidden auto; animation: bg .35s ease-out both; }
+  .match { position: fixed; inset: 0; z-index: 30; background: var(--green); color: var(--on-accent); display: flex; flex-direction: column; align-items: center; gap: 20px; padding: 40px 24px calc(28px + env(safe-area-inset-bottom)); text-align: center; overflow: hidden auto; animation: bg .35s ease-out both; }
   .match > :not(.seed) { max-width: 432px; width: 100%; position: relative; z-index: 1; }
   .light { color: var(--leaf) !important; }
   .ring { border: 2.5px solid var(--pink); border-radius: 50%; padding: 0 10px; }
@@ -52,7 +52,7 @@
   .summary b { font-weight: 500; font-size: 15px; text-align: right; }
   .ctas { margin-top: auto; display: flex; flex-direction: column; gap: 10px; }
   .cream { background: var(--paper); border-color: var(--paper); color: var(--ink); }
-  .outline { border-color: var(--paper); color: #fff; background: transparent; }
+  .outline { border-color: var(--paper); color: var(--on-accent); background: transparent; }
   .pop { animation: pop .45s ease-out both; }
   .d1 { animation-delay: .1s; } .d2 { animation-delay: .75s; } .d3 { animation-delay: .9s; }
   .seed { position: absolute; top: -12px; left: calc(var(--i) * 7.3% + 2%); width: 8px; height: 14px; border-radius: 8px 0 8px 0; background: var(--leaf); opacity: .8; animation: fall calc(2.4s + var(--i) * .13s) ease-in calc(var(--i) * .09s) both; z-index: 0; }

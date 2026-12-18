@@ -173,7 +173,7 @@
       {#if preview}
         <img src={preview} alt="Vista previa de tu planta" />
       {:else}
-        <PlantArt kind="potus" size={72} pot="#F6F3EC" />
+        <PlantArt kind="potus" size={72} pot="var(--paper-2)" />
         <span>Toca para sacar o elegir una foto</span>
       {/if}
       <input type="file" accept="image/*" class="sr" onchange={onPhoto} />
@@ -301,11 +301,11 @@
 <style>
   .top { display: flex; flex-direction: column; gap: 8px; border-bottom: 1.5px solid var(--ink); padding-bottom: 14px; }
   .step { display: flex; flex-direction: column; gap: 10px; }
-  .photo { border: 1.5px dashed var(--ink); border-radius: var(--radius); min-height: 160px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; cursor: pointer; overflow: hidden; background: #fff; text-align: center; font-size: 15px; }
+  .photo { border: 1.5px dashed var(--ink); border-radius: var(--radius); min-height: 160px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; cursor: pointer; overflow: hidden; background: var(--white); text-align: center; font-size: 15px; }
   .photo.has { border-style: solid; }
   .photo img { width: 100%; max-height: 320px; object-fit: cover; }
   .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-  .sp { border: 1.5px solid var(--line-2); background: #fff; border-radius: var(--radius); padding: 8px 4px 10px; display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; }
+  .sp { border: 1.5px solid var(--line-2); background: var(--white); border-radius: var(--radius); padding: 8px 4px 10px; display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; }
   .sp[aria-pressed='true'] { border: 2px solid var(--green); background: var(--leaf); }
   .sp b { font-weight: 500; font-size: 14px; }
   .sp i { font-size: 11px; color: var(--muted); }

@@ -8,5 +8,5 @@
 </a>
 
 <style>
-  .logo { display: inline-flex; align-items: center; gap: 8px; color: var(--green); font-family: var(--display); font-weight: 600; letter-spacing: -0.5px; text-decoration: none; min-height: 44px; }
+  .logo { display: inline-flex; align-items: center; gap: 8px; color: var(--green-text); font-family: var(--display); font-weight: 600; letter-spacing: -0.5px; text-decoration: none; min-height: 44px; }
 </style>

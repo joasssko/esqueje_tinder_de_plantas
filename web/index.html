@@ -4,6 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#F6F3EC" />
+    <script>
+      // Aplica el modo oscuro antes de pintar, para que no parpadee (por defecto: claro).
+      try { if (localStorage.getItem('esqueje.theme') === 'dark') { document.documentElement.dataset.theme = 'dark'; document.querySelector('meta[name="theme-color"]').content = '#0F1D16'; } } catch (e) {}
+    </script>
     <meta name="description" content="Intercambia plantas con gente de tu barrio. Aquí nada se vende: todo se comparte." />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />

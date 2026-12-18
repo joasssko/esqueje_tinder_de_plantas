@@ -1,4 +1,5 @@
 <script>
+  import ThemeToggle from '../lib/ThemeToggle.svelte';
   import { pb, errorText } from '../lib/pb.js';
   import { session } from '../lib/session.svelte.js';
   import Nav from '../lib/Nav.svelte';
@@ -46,7 +47,10 @@
 </script>
 
 <main class="screen with-nav">
-  <span class="label">Charlas</span>
+  <div class="between">
+    <span class="label">Charlas</span>
+    <ThemeToggle />
+  </div>
   <h1>Tus <span class="mark">polinizaciones</span></h1>
   {#if error}<p class="error" role="alert">{error}</p>{/if}
   <PushToggle compact />
@@ -86,10 +90,10 @@
   ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
   .item { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
   .item.closed { opacity: .7; }
-  .avatar { width: 44px; height: 44px; flex: none; border-radius: 50%; background: var(--leaf); color: var(--green); display: flex; align-items: center; justify-content: center; font: 500 18px var(--display); }
+  .avatar { width: 44px; height: 44px; flex: none; border-radius: 50%; background: var(--leaf); color: var(--green-text); display: flex; align-items: center; justify-content: center; font: 500 18px var(--display); }
   .text { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
   .text b { font: 500 17px var(--display); }
-  .green { color: var(--green); }
-  .count { min-width: 24px; height: 24px; padding: 0 7px; border-radius: 12px; background: var(--clay); color: #fff; font-size: 13px; font-weight: 600; display: flex; align-items: center; justify-content: center; }
+  .green { color: var(--green-text); }
+  .count { min-width: 24px; height: 24px; padding: 0 7px; border-radius: 12px; background: var(--clay); color: var(--on-accent); font-size: 13px; font-weight: 600; display: flex; align-items: center; justify-content: center; }
   .text b.bold { font-weight: 700; }
 </style>
